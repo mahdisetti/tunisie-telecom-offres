@@ -1,0 +1,1 @@
+{"name":"tunisie-telecom/offres-employes","description":"Plateforme MVC des avantages et offres partenaires Tunisie Telecom","type":"project","require":{"php":">=8.1","ext-pdo":"*","ext-pdo_mysql":"*","ext-fileinfo":"*"},"autoload":{"classmap":["app/controllers/","app/models/","app/services/","app/middleware/"]}}

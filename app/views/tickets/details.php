@@ -1,0 +1,1 @@
+<h1>Ticket <?=e($ticket['reference'])?></h1><div class="form-card"><p><strong>Sujet :</strong> <?=e($ticket['subject'])?></p><p><strong>Catégorie :</strong> <?=e($ticket['category'])?></p><p><strong>Statut :</strong> <?=e(status_label($ticket['status']))?></p><p><?=nl2br(e($ticket['message']))?></p></div>

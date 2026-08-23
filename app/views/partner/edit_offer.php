@@ -1,0 +1,1 @@
+<h1>Modifier une offre</h1><div class="form-card"><p><strong><?=e($offer['title'])?></strong></p><p>Statut : <?=e(status_label($offer['status']))?></p><p>Contactez l’administration pour modifier une offre déjà soumise et préserver la traçabilité de la signature.</p><a href="<?=e(url('partner/offers'))?>">Retour à mes offres</a></div>

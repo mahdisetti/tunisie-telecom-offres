@@ -1,0 +1,1 @@
+</section><footer>© <?=date('Y')?> Tunisie Telecom · Plateforme avantages collaborateurs</footer></main><script src="<?=e(url('assets/js/main.js'))?>"></script><script src="<?=e(url('assets/js/signature.js'))?>"></script></body></html>

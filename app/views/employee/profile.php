@@ -1,0 +1,1 @@
+<h1>Mon profil</h1><div class="form-card"><p><strong>Nom :</strong> <?=e($employee['full_name'])?></p><p><strong>E-mail :</strong> <?=e($employee['email'])?></p><p><strong>Matricule :</strong> <?=e($employee['employee_number'])?></p><p><strong>Département :</strong> <?=e($employee['department'])?></p></div>

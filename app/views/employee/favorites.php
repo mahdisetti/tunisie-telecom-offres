@@ -1,0 +1,1 @@
+<h1>Mes offres favorites</h1><p>Retrouvez les avantages disponibles pour les collaborateurs.</p><div class="offers-grid"><?php foreach($offers as$offer):require BASE_PATH.'/app/views/employee/_offer_card.php';endforeach;?></div>

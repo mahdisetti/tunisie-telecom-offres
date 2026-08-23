@@ -1,0 +1,2 @@
+<?php
+final class OfferService { public static function submit(array $partner,array $data):int{if((float)$data['discounted_price']>=(float)$data['original_price'])throw new InvalidArgumentException('Le prix collaborateur doit être inférieur au prix public.');$db=Database::connect();$db->beginTransaction();try{$id=Offer::create((int)$partner['id'],$data);SignatureService::sign((int)$partner['user_id'],'offer',$id,$data);$db->commit();return$id;}catch(Throwable $e){$db->rollBack();throw$e;}} }

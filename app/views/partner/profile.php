@@ -1,0 +1,1 @@
+<h1>Profil partenaire</h1><div class="form-card"><p><strong>Entreprise :</strong> <?=e($partner['company_name'])?></p><p><strong>Type :</strong> <?=e($partner['company_type'])?></p><p><strong>Ville :</strong> <?=e($partner['city'])?></p><p><strong>E-mail :</strong> <?=e($partner['email'])?></p></div>

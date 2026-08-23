@@ -1,0 +1,2 @@
+<?php
+class Employee { public static function create(int $userId,array $data): int { $s=Database::connect()->prepare('INSERT INTO employees(user_id,employee_number,department,phone) VALUES(?,?,?,?)');$s->execute([$userId,$data['employee_number'],$data['department']??'',$data['phone']??'']);return(int)Database::connect()->lastInsertId(); } public static function byUser(int $userId): ?array { $s=Database::connect()->prepare('SELECT e.*,u.full_name,u.email FROM employees e JOIN users u ON u.id=e.user_id WHERE e.user_id=?');$s->execute([$userId]);return$s->fetch()?:null; } }

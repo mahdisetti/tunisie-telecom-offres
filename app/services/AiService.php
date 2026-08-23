@@ -1,0 +1,2 @@
+<?php
+final class AiService {public static function ask(string $question):?array{$endpoint=rtrim(env('AI_API_URL','http://127.0.0.1:5000'),'/').'/api/chat';$context=stream_context_create(['http'=>['method'=>'POST','header'=>"Content-Type: application/json\r\n",'content'=>json_encode(['message'=>$question]),'timeout'=>5]]);$result=@file_get_contents($endpoint,false,$context);return$result?json_decode($result,true):null;} }

@@ -1,0 +1,2 @@
+<?php
+final class ApplicationService { public static function submit(array $employee,array $offer,array $data):int{if($offer['status']!=='published'||(int)$offer['available_places']<1)throw new InvalidArgumentException('Cette offre n’est plus disponible.');$db=Database::connect();$db->beginTransaction();try{$id=Application::create((int)$employee['id'],(int)$offer['id'],$data);SignatureService::sign((int)$employee['user_id'],'application',$id,$data);$db->commit();return$id;}catch(Throwable$e){$db->rollBack();throw$e;}} }

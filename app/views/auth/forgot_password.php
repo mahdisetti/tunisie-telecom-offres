@@ -1,0 +1,1 @@
+<div class="auth-card"><h1>Mot de passe oublié</h1><p>Contactez l’administration Tunisie Telecom pour réinitialiser votre accès.</p><a class="button primary" href="<?=e(url('login'))?>">Retour à la connexion</a></div>

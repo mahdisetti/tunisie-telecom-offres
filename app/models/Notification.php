@@ -1,0 +1,2 @@
+<?php
+class Notification { public static function create(int $user,string $title,string $message,string $url=''):void{$s=Database::connect()->prepare('INSERT INTO notifications(user_id,title,message,link) VALUES(?,?,?,?)');$s->execute([$user,$title,$message,$url]);}public static function byUser(int $user):array{$s=Database::connect()->prepare('SELECT * FROM notifications WHERE user_id=? ORDER BY created_at DESC LIMIT 30');$s->execute([$user]);return$s->fetchAll();} }

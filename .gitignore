@@ -1,0 +1,14 @@
+.env
+/vendor/
+storage/documents/*
+!storage/documents/.gitkeep
+storage/signatures/*
+!storage/signatures/.gitkeep
+storage/contracts/*
+!storage/contracts/.gitkeep
+storage/logs/*
+!storage/logs/.gitkeep
+public/uploads/offers/*
+!public/uploads/offers/.gitkeep
+python-ai/.venv/
+python-ai/__pycache__/

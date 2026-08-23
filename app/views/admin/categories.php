@@ -1,0 +1,1 @@
+<h1>Catégories d’offres</h1><form class="filters" method="post"><?=csrf_field()?><input name="name" placeholder="Nouvelle catégorie" required><button class="button primary">Ajouter</button></form><div class="table-wrap"><table><?php foreach($categories as$c):?><tr><td><?=e($c['icon'])?> <?=e($c['name'])?></td></tr><?php endforeach;?></table></div>
